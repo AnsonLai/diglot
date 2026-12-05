@@ -1,0 +1,96 @@
+{
+  "built": "2026-12-05T17:21:00Z",
+  "core_criteria": {
+    "confidence_min": 1.0,
+    "en_zipf_min": 3.5,
+    "pos": [
+      "adj",
+      "adv",
+      "noun"
+    ]
+  },
+  "format": 1,
+  "inputs": {
+    "files": {
+      "code/emit.py": "sha256:2f610daf77e11e4259362ef9443b0fae146d93ee876c690ba1f298c0f61fd3df",
+      "code/grow.py": "sha256:3e8ac653d9b051c24eb4e42bb0e204abcb87bb471ec8bbc2ff98f6c52ed83b47",
+      "code/hazards.py": "sha256:58c606a704ff4d01f6556e30e0e0d24de22a37bedfc38b6919fe2cbddf0b152a",
+      "code/langs.py": "sha256:a0a2237c17403fbbb2580fdd850806d2e6a23c54f349367a776aa223b163d7cc",
+      "code/rechecklane.py": "sha256:b667026a86f61bc3c2fd99e78b7d30a2adff5a8c304171e51f40640ab5ed2a55",
+      "code/registerlane.py": "sha256:d60049ec43a3c3372fb8a916fedfcd8c4760fb7a9687386c53036792528de178",
+      "code/review.py": "sha256:1229203c0a24ae3bf4ac73ca429141bc308cd8bfd15d73cc90d16460f1f3b393",
+      "code/safetylane.py": "sha256:0e8326e23c02f14243908989f9c998c898521f5c0c3296c2608061cf367b79b8",
+      "code/textnorm.py": "sha256:6640a86990778c7ea21b6c52661d40218b468eb25f653afc4e2a4ee59b41f799",
+      "code/vote.py": "sha256:70018adfb26c7a633d2abcfd2cbd1c7ce9832300f6ab3ecbbbe8e53215a90bf9",
+      "expansion/verb-guards-jpn-v1.json": null,
+      "expansion/word-promotions-jpn-v1.json": null,
+      "interim/jpn.jmdict.tsv": "sha256:b20e6430935ceeb4f97a96305adb89df9fa9b3c41efd24cd5284414fa9a4ab89",
+      "interim/jpn.kaikki.tsv": "sha256:8ea4a0838177e51f393fa5df2e4b318982aff8e51f0fbdd13ff0406f0736498f",
+      "review/agents.jpn.jsonl": "sha256:b057bac859b978511ffd026a38cc75dcb016f94830df43ec65ca0998bb04ec25",
+      "review/decisions.jpn.tsv": null,
+      "review/decisions.llm.jpn.tsv": null,
+      "review/decisions.llmreview.jpn.tsv": "sha256:1653ca9c8ac07dcf7111169eeb5a7fdac35f93f320d00aeff975df8a63bcb5b3",
+      "review/decisions.llmselected.jpn.tsv": "sha256:7104ee0bc5e51dd4f7c97574f4253769ca74516cf0509a8a009c627766482129",
+      "review/generated-agents-forms.jpn.tsv": null,
+      "review/generated-agents.jpn.tsv": null,
+      "review/generated-forms.jpn.tsv": null,
+      "review/generated.jpn.tsv": null,
+      "review/grow.jpn.jsonl": null,
+      "review/judge.jpn.jsonl": null,
+      "review/phrases.jpn.json": null,
+      "review/recheck.jpn.tsv": "sha256:758c6fdfe0467e725c27c19191ed3e73fd5e7ca8f0586e1093d73b291b819b8c",
+      "review/register.jpn.tsv": null,
+      "review/safety.jpn.tsv": "sha256:8d1ff1b4f13444e623223da2bfb0e40a8a224fc19880751e6884c00f2d8fb6d5",
+      "review/tiebreak.jpn.jsonl": null
+    },
+    "fingerprint": "sha256:a75ad2479014eadb23d93015d1005ffb78a3903eeb084897f4efe45aa48fee7d",
+    "rubric": "sha256:9ac493d7d5591cf4d93420cfe8a0700cca26304d8fe555e5bf333cf0610eb06c"
+  },
+  "language": "jpn",
+  "licence": {
+    "commercial_use": true,
+    "key": "CC-BY-SA-4.0",
+    "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "share_alike": true,
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "max_candidates_per_entry": 4,
+  "sharding": {
+    "algorithm": "fnv1a-32",
+    "count": 64
+  },
+  "sources": [
+    {
+      "file": "JMdict_e.gz",
+      "licence": "CC-BY-SA-4.0",
+      "name": "jmdict",
+      "sha256": "a3e5d25d16ee6b14e19858d3eadb9613e485f77dc38a65f643a568fee15391ce"
+    },
+    {
+      "file": "JmdictFurigana.json",
+      "licence": "CC-BY-SA-4.0",
+      "name": "jmdict-furigana",
+      "sha256": "5367799e77eb385f037d52d2c1778efc0fc0d350aefa7c7fad4ac01e37a59bd4"
+    },
+    {
+      "file": "kaikki-raw.jsonl.gz",
+      "licence": "CC-BY-SA-4.0",
+      "name": "kaikki",
+      "sha256": "0071ccc21e6b35bcb0d57a742eac5868e5b21b7bf7ec99b1755982ca28dbed94"
+    }
+  ],
+  "tiers": {
+    "core": {
+      "bytes_gzipped": 497953,
+      "lemmas": 3438,
+      "shards": 64
+    },
+    "extended": {
+      "bytes_gzipped": 3299883,
+      "lemmas": 36076,
+      "shards": 64
+    }
+  },
+  "total_bytes_gzipped": 3797836,
+  "version": "v1"
+}
