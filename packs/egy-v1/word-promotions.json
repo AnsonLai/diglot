@@ -1,0 +1,1996 @@
+{
+  "entries": [
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "abomination",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓃀𓅱𓏏"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "acacia",
+      "pos": "noun",
+      "potentialOccurrences": 10,
+      "target": "𓍲𓈖𓍿𓏏𓆱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "ache",
+      "pos": "verb",
+      "potentialOccurrences": 9,
+      "target": "𓌻𓂋𓋳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "adversary",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓐍𓆑𓏏"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "alabaster",
+      "pos": "noun",
+      "potentialOccurrences": 10,
+      "target": "𓍱𓊌"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "amulet",
+      "pos": "noun",
+      "potentialOccurrences": 18,
+      "target": "𓅱𓍑𓄿𓋩"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "ancestor",
+      "pos": "noun",
+      "potentialOccurrences": 10,
+      "target": "𓁶𓊪𓂝𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "anoint",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓅨𓂋𓎛𓏋"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "appease",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓋴𓊵𓏏𓊪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "artisan",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓎛𓅓𓅱𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "artistry",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓎛𓈟𓍍"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "asp",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓂝𓄿𓂋𓏏𓆗"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "avenge",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓐩𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "awning",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓅨𓂋𓅓𓏏"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "bandage",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓅱𓏏𓋳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "barbarian",
+      "pos": "noun",
+      "potentialOccurrences": 16,
+      "target": "𓊪𓆓𓏏𓌒𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "barley",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓇋𓏏𓇠"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "basalt",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓃀𓐍𓈖𓊌"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "bearer",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓂋𓏠𓈖𓏌𓏲𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "beggar",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓂧𓃀𓎛𓅱𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "bequeath",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓋴𓎗𓅱𓏏𓏝"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "bestow",
+      "pos": "verb",
+      "potentialOccurrences": 4,
+      "target": "𓂋𓂧𓇋𓂡"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "bier",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓄿𓍘𓇋𓏲𓏏𓆱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "birthing",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓄟𓅱𓏏"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "bitterly",
+      "pos": "adv",
+      "potentialOccurrences": 12,
+      "target": "𓅓𓂧𓎛𓂋"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "bowing",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓎡𓋴𓇋𓅱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "brazier",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓂝𓐍𓊮"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "buttock",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓐍𓊪𓂧𓄹"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "carnelian",
+      "pos": "noun",
+      "potentialOccurrences": 10,
+      "target": "𓎛𓂋𓋴𓏏𓊌"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "cartouche",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓍲𓈖𓏌"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "carve",
+      "pos": "verb",
+      "potentialOccurrences": 19,
+      "target": "𓆱𓐍𓏏𓂽"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "chariot",
+      "pos": "noun",
+      "potentialOccurrences": 46,
+      "target": "𓅨𓂋𓂋𓇋𓇋𓏏𓌝"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "chatter",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓆈𓏥𓂋𓏤𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "clemency",
+      "pos": "noun",
+      "potentialOccurrences": 11,
+      "target": "𓋴𓆑𓏏𓂉𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "clothe",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓎛𓃀𓋴𓋳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "coffer",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓄿𓏏𓊪𓀋𓆱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "conceive",
+      "pos": "verb",
+      "potentialOccurrences": 4,
+      "target": "𓃛𓂋"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "confine",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓐍𓈖𓂋𓇋𓂉𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "contemplate",
+      "pos": "verb",
+      "potentialOccurrences": 6,
+      "target": "𓅱𓄿𓅱𓄿𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "converse",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓌃𓂧𓅱𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "courtier",
+      "pos": "noun",
+      "potentialOccurrences": 18,
+      "target": "𓋴𓍋"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "craftsman",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓎛𓅓𓅱𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "cramped",
+      "pos": "adj",
+      "potentialOccurrences": 7,
+      "target": "𓉔𓈖𓈎𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "crocodile",
+      "pos": "noun",
+      "potentialOccurrences": 33,
+      "target": "𓅓𓋴𓎛𓆌"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "cubit",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓎔𓂝𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "darkly",
+      "pos": "adv",
+      "potentialOccurrences": 3,
+      "target": "𓅓𓎡𓎡𓅱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "dazzling",
+      "pos": "adj",
+      "potentialOccurrences": 6,
+      "target": "𓍿𓉔𓈖𓇳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "deben",
+      "pos": "noun",
+      "potentialOccurrences": 7,
+      "target": "𓄲𓈖𓊌"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "decorate",
+      "pos": "verb",
+      "potentialOccurrences": 11,
+      "target": "𓋴𓐭𓈙𓂋𓏏"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "defy",
+      "pos": "verb",
+      "potentialOccurrences": 14,
+      "target": "𓂋𓈎𓂢"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "descendant",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓅓𓆱𓏏"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "dignitary",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓋴𓂝𓎛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "disposition",
+      "pos": "noun",
+      "potentialOccurrences": 8,
+      "target": "𓃀𓇋𓏏𓈞𓄑𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "docile",
+      "pos": "adj",
+      "potentialOccurrences": 3,
+      "target": "𓊵𓏏𓊪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "droplet",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓅷𓈒"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "drunkard",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓏏𓐍𓅱𓏊𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "dusk",
+      "pos": "noun",
+      "potentialOccurrences": 7,
+      "target": "𓅓𓈙𓂋𓅱𓇳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "eastward",
+      "pos": "adv",
+      "potentialOccurrences": 2,
+      "target": "𓂋𓇋𓄿𓃀𓏏𓇋"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "ebony",
+      "pos": "noun",
+      "potentialOccurrences": 12,
+      "target": "𓎱𓈖𓇌𓆱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "electrum",
+      "pos": "noun",
+      "potentialOccurrences": 7,
+      "target": "𓍑𓂝𓅓𓋞"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "embalm",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓅱𓏏𓊭"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "embalmer",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓐎𓏏𓂡"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "encircle",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓍲𓈖"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "enclose",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓇋𓏎𓈖𓎛𓍢𓂡"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "envoy",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓄋𓊪𓅱𓏏𓇋𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "expanse",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓄫𓅱𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "eyebrow",
+      "pos": "noun",
+      "potentialOccurrences": 16,
+      "target": "𓇋𓈖𓎛𓁹"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "eyelid",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓋴𓂧𓂋𓅓𓁹"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "fisherman",
+      "pos": "noun",
+      "potentialOccurrences": 9,
+      "target": "𓅱𓎛𓂝𓅱𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "flail",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓈖𓐍𓄿𓐍𓄿𓌂"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "flatten",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓂧𓅱𓈖𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "flax",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓅓𓎛𓆰"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "flotilla",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓊣𓊛𓏥"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "flutter",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓂝𓂝𓅱𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "fondness",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓊨𓏏𓄣"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "foreigner",
+      "pos": "noun",
+      "potentialOccurrences": 9,
+      "target": "𓊪𓆓𓏏𓌒𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "fowl",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓄿𓊪𓂧𓏏𓅱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "fragrant",
+      "pos": "adj",
+      "potentialOccurrences": 2,
+      "target": "𓋴𓍿𓇋𓂉"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "frail",
+      "pos": "adj",
+      "potentialOccurrences": 3,
+      "target": "𓎼𓅱𓃀𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "functionary",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓇋𓅓𓊨𓏏𓂝𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "furnish",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓎼𓂋𓍅𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "gazelle",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓎼𓎛𓋴𓃴"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "giraffe",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓅓𓂝𓅓𓂝𓄛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "gleam",
+      "pos": "verb",
+      "potentialOccurrences": 17,
+      "target": "𓍿𓎛𓈖𓋥"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "glide",
+      "pos": "verb",
+      "potentialOccurrences": 5,
+      "target": "𓈖𓆑𓈖𓆑𓂻"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "glittering",
+      "pos": "adj",
+      "potentialOccurrences": 2,
+      "target": "𓊪𓋴𓂧𓇳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "gloomy",
+      "pos": "adj",
+      "potentialOccurrences": 8,
+      "target": "𓎡𓎡𓅱𓇳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "goblet",
+      "pos": "noun",
+      "potentialOccurrences": 24,
+      "target": "𓎛𓊃𓎺"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "granary",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓍲𓈖𓅱𓏏𓉐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "hairdresser",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓈖𓈙𓏏𓁸"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "hasten",
+      "pos": "verb",
+      "potentialOccurrences": 12,
+      "target": "𓆼𓄿𓐍𓂻"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "heed",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓄔𓅓"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "helmsman",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓈞𓅓𓇋𓇋𓊦𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "heron",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓃀𓈖𓅱𓅤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "hippopotamus",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓂧𓃀𓃯"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "hoof",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓄙𓏏𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "hound",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓍿𓊃𓅓𓃡"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "hurl",
+      "pos": "verb",
+      "potentialOccurrences": 17,
+      "target": "𓆼𓄿𓂝𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "illustrious",
+      "pos": "adj",
+      "potentialOccurrences": 2,
+      "target": "𓋴𓂝𓎛𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "incense",
+      "pos": "noun",
+      "potentialOccurrences": 15,
+      "target": "𓋴𓈖𓍿𓂋𓊮"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "inhabit",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓎛𓅓𓋴𓇋𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "instruct",
+      "pos": "verb",
+      "potentialOccurrences": 5,
+      "target": "𓋴𓃀𓄿𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "intellect",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓄣𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "inundation",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓎛𓂝𓊪𓇋𓈗"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "invoke",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓇼𓀢"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "jackal",
+      "pos": "noun",
+      "potentialOccurrences": 8,
+      "target": "𓊃𓄿𓃀𓃥"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "joyful",
+      "pos": "adj",
+      "potentialOccurrences": 2,
+      "target": "𓂋𓈙𓅱𓀠"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "judicious",
+      "pos": "adj",
+      "potentialOccurrences": 2,
+      "target": "𓇋𓊪𓏛𓄣𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "kilt",
+      "pos": "noun",
+      "potentialOccurrences": 8,
+      "target": "𓍲𓈖𓂧𓇋𓏏𓋳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "kingship",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓇓𓏏𓈖𓇋𓇋𓏏𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "kohl",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓅓𓋴𓂧𓅓𓏏𓊌"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "lapis",
+      "pos": "noun",
+      "potentialOccurrences": 10,
+      "target": "𓐍𓋴𓃀𓂧𓊌"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "lash",
+      "pos": "noun",
+      "potentialOccurrences": 13,
+      "target": "𓍱𓊃𓅓𓄛𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "loaf",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓏏𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "loosen",
+      "pos": "verb",
+      "potentialOccurrences": 6,
+      "target": "𓋴𓆑𓐍𓂡"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "lyre",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓈖𓃀𓇋𓏏𓍁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "maidservant",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓍏𓃀𓅡𓄿𓏏𓏛𓁐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "majordomo",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓁷𓂋𓉐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "melon",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓋴𓈙𓊪𓏏𓏅𓏥"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "mend",
+      "pos": "verb",
+      "potentialOccurrences": 4,
+      "target": "𓎼𓂋𓎼𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "merciful",
+      "pos": "adj",
+      "potentialOccurrences": 3,
+      "target": "𓊵𓏏𓊪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "midwife",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓄟𓋴𓏏𓁐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "mingle",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓍋𓃀𓐍𓏴𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "moisten",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓃛𓏲𓎛𓈗"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "moor",
+      "pos": "verb",
+      "potentialOccurrences": 10,
+      "target": "𓏠𓈖𓇋𓊛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "mooring",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓂧𓏇𓇋𓈇𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "mourn",
+      "pos": "verb",
+      "potentialOccurrences": 12,
+      "target": "𓇋𓄿𓎡𓃀𓁸"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "mummify",
+      "pos": "verb",
+      "potentialOccurrences": 5,
+      "target": "𓅱𓏏𓊭"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "myrrh",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓂝𓈖𓅂𓈒𓏥"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "natron",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓎛𓊃𓏠𓈖𓊺"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "nostril",
+      "pos": "noun",
+      "potentialOccurrences": 16,
+      "target": "𓈙𓂋𓏏𓂉"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "oar",
+      "pos": "noun",
+      "potentialOccurrences": 20,
+      "target": "𓅱𓋴𓂋𓅱𓊛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "obelisk",
+      "pos": "noun",
+      "potentialOccurrences": 8,
+      "target": "𓏏𓐍𓈖𓌙"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "odor",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓋴𓍿𓐎"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "ointment",
+      "pos": "noun",
+      "potentialOccurrences": 10,
+      "target": "𓌳𓂋𓎛𓏏𓏋"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "ordeal",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓈎𓌟𓈖𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "ostrich",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓈖𓇋𓏲𓂢𓅭"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "overseer",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓅓𓂋𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "overturn",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓊪𓈖𓂝𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "pant",
+      "pos": "verb",
+      "potentialOccurrences": 4,
+      "target": "𓉔𓄿𓂐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "pasture",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓋴𓅓𓅱𓇏"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "pebble",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓂝𓂋𓆰"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "perish",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓄿𓈎𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "perspire",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓆑𓂧𓈗"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "petal",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓂝𓃀𓆰"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "pharaoh",
+      "pos": "noun",
+      "potentialOccurrences": 58,
+      "target": "𓉐𓏤𓉻𓉐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "platter",
+      "pos": "noun",
+      "potentialOccurrences": 13,
+      "target": "𓅮𓏏𓎺"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "pluck",
+      "pos": "verb",
+      "potentialOccurrences": 8,
+      "target": "𓅱𓇉𓄿𓂡"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "plunge",
+      "pos": "verb",
+      "potentialOccurrences": 18,
+      "target": "𓅓𓎛𓈗"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "pomegranate",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓇋𓈖𓉔𓅓𓈖𓆰"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "priestess",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓃂𓏏𓁐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "prostrate",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓎛𓂧𓃀𓂻𓈖"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "prow",
+      "pos": "noun",
+      "potentialOccurrences": 10,
+      "target": "𓄂𓏏𓊛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "purification",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓂝𓃀𓅱𓄐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "pylon",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓃀𓐍𓈖𓏏"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "quake",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓋴𓂧𓄿𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "quay",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓌳𓂋𓇋𓏏𓊛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "radiance",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓇋𓄿𓐍𓅱𓇶"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "radiant",
+      "pos": "adj",
+      "potentialOccurrences": 4,
+      "target": "𓊪𓋴𓂧𓇳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "ration",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓎛𓏏𓂋𓏊"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "rebellious",
+      "pos": "adj",
+      "potentialOccurrences": 2,
+      "target": "𓃀𓏏𓈖𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "recite",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓈙𓂧𓇋𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "rejoice",
+      "pos": "verb",
+      "potentialOccurrences": 7,
+      "target": "𓎛𓂝𓀠"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "remnant",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓊃𓊪𓊃𓊪𓇋𓇋𓏏𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "repel",
+      "pos": "verb",
+      "potentialOccurrences": 4,
+      "target": "𓇋𓂧𓂋"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "repulse",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓍲𓈖𓂝𓏏𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "revile",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓍲𓈖𓏏𓍢𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "riverbank",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓇋𓂧𓃀𓈄"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "rudder",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓎛𓅓𓅱𓊛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "sandal",
+      "pos": "noun",
+      "potentialOccurrences": 37,
+      "target": "𓍿𓃀𓅱𓋸"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "sandbank",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓎗𓃀𓈆"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "sarcophagus",
+      "pos": "noun",
+      "potentialOccurrences": 12,
+      "target": "𓈎𓌠"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "scarab",
+      "pos": "noun",
+      "potentialOccurrences": 10,
+      "target": "𓐍𓊪𓂋𓂋𓆣"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "scarcely",
+      "pos": "adv",
+      "potentialOccurrences": 15,
+      "target": "𓎛𓅱𓂋𓅱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "scatter",
+      "pos": "verb",
+      "potentialOccurrences": 11,
+      "target": "𓅱𓈙𓂡"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "scepter",
+      "pos": "noun",
+      "potentialOccurrences": 7,
+      "target": "𓋴𓐍𓅓𓌂"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "scorpion",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓋴𓂋𓈎𓏏𓆣"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "scribe",
+      "pos": "noun",
+      "potentialOccurrences": 43,
+      "target": "𓏞𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "sculptor",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓋴𓋹𓈖𓐍𓀾𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "scurry",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓉔𓏲𓉔𓏲𓂻"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "seethe",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓄿𓆑𓂋𓊮"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "serene",
+      "pos": "adj",
+      "potentialOccurrences": 3,
+      "target": "𓊵𓏏𓊪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "serpent",
+      "pos": "noun",
+      "potentialOccurrences": 10,
+      "target": "𓆙𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "sever",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓈙𓂝𓂧𓌪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "shiver",
+      "pos": "verb",
+      "potentialOccurrences": 17,
+      "target": "𓋴𓂧𓄿𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "shriek",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓋴𓃀𓎛𓄑𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "sickly",
+      "pos": "adj",
+      "potentialOccurrences": 2,
+      "target": "𓌳𓂋𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "sift",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓈖𓐍𓍚"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "slay",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓋴𓌳𓄿𓌪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "snare",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓊃𓐍𓏏𓌧𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "sniff",
+      "pos": "verb",
+      "potentialOccurrences": 4,
+      "target": "𓋴𓈖𓂉"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "soar",
+      "pos": "verb",
+      "potentialOccurrences": 8,
+      "target": "𓅮𓂻"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "soften",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓋴𓎼𓈖𓈖𓀉"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "solitude",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓌡𓂝𓂝𓅱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "somber",
+      "pos": "adj",
+      "potentialOccurrences": 4,
+      "target": "𓎡𓎡𓅱𓇳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "soothe",
+      "pos": "verb",
+      "potentialOccurrences": 7,
+      "target": "𓋴𓊵𓏏𓊪𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "spacious",
+      "pos": "adj",
+      "potentialOccurrences": 3,
+      "target": "𓅱𓋴𓐍𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "sparkle",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓊪𓋴𓂧𓇳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "sphinx",
+      "pos": "noun",
+      "potentialOccurrences": 7,
+      "target": "𓊏𓊪𓅆"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "spittle",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓇋𓈙𓈙"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "splendor",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓄿𓐍𓅱𓇳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "spurn",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓅱𓇋𓆛𓈖𓂢𓈖"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "stairway",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓇋𓊪𓊍"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "stale",
+      "pos": "adj",
+      "potentialOccurrences": 5,
+      "target": "𓎛𓅱𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "stallion",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓋴𓋴𓅓𓏏𓃗"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "stammer",
+      "pos": "verb",
+      "potentialOccurrences": 4,
+      "target": "𓈖𓇋𓏏𓇋𓏏𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "stew",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓊪𓋴𓇋𓊮"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "steward",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓅓𓂋𓉐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "storehouse",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓍲𓈖𓂝𓉐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "stride",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓂻𓏏𓏤"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "subdue",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓂧𓂋𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "summons",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓂝𓈙𓐎"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "sweetmeat",
+      "pos": "noun",
+      "potentialOccurrences": 8,
+      "target": "𓃀𓈖𓂋𓏏𓏊"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "sycamore",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓈖𓉔𓏏𓆭"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "tambourine",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓋴𓂋𓅓𓏯"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "taunt",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓅓𓅷𓄿𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "tempest",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓈖𓈙𓈖𓇋𓊡"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "thrash",
+      "pos": "verb",
+      "potentialOccurrences": 5,
+      "target": "𓉻𓂝𓄿𓎼𓂾𓂝"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "totter",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓏌𓅱𓏏𓅱𓏏"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "treacherous",
+      "pos": "adj",
+      "potentialOccurrences": 3,
+      "target": "𓂝𓅱𓈖𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "tremble",
+      "pos": "verb",
+      "potentialOccurrences": 20,
+      "target": "𓋴𓂧𓄿𓅪"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "tumble",
+      "pos": "verb",
+      "potentialOccurrences": 9,
+      "target": "𓊃𓃀𓈖"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "tunic",
+      "pos": "noun",
+      "potentialOccurrences": 24,
+      "target": "𓂧𓄿𓇋𓅱𓋳"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "underworld",
+      "pos": "noun",
+      "potentialOccurrences": 6,
+      "target": "𓇼𓏏𓉐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "unfold",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓊪𓎼𓇋𓇋𓂐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "unguent",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓌳𓂋𓎛𓏏𓏋"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "uraeus",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓇋𓂝𓂋𓏏𓆗"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "ushabti",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓆷𓍯𓃀𓏏𓇌𓀾"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "valor",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓈎𓈖𓏏𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "vanish",
+      "pos": "verb",
+      "potentialOccurrences": 16,
+      "target": "𓂋𓅱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "vanquish",
+      "pos": "verb",
+      "potentialOccurrences": 5,
+      "target": "𓈖𓐍𓏏𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "vigorous",
+      "pos": "adj",
+      "potentialOccurrences": 4,
+      "target": "𓈎𓈖𓀜"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-selected",
+      "lemma": "viper",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓎛𓆑𓄿𓅱𓆙"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "vulture",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓈖𓂋𓏏𓅐"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "waddle",
+      "pos": "verb",
+      "potentialOccurrences": 4,
+      "target": "𓎛𓃀𓅡𓄿𓃀𓅡𓄿𓂻"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "wail",
+      "pos": "noun",
+      "potentialOccurrences": 2,
+      "target": "𓇋𓄿𓎡𓃀𓁸"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "wail",
+      "pos": "verb",
+      "potentialOccurrences": 2,
+      "target": "𓃛𓅱𓀁"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "watermelon",
+      "pos": "noun",
+      "potentialOccurrences": 3,
+      "target": "𓃀𓂧𓂧𓅱𓂓𓂸𓆰𓏥"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "weep",
+      "pos": "verb",
+      "potentialOccurrences": 22,
+      "target": "𓂋𓅓𓇋𓁿"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "westward",
+      "pos": "adv",
+      "potentialOccurrences": 4,
+      "target": "𓂋𓇋𓏠𓈖𓏏𓇋"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "wharf",
+      "pos": "noun",
+      "potentialOccurrences": 35,
+      "target": "𓌳𓂋𓇋𓏏𓊛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "widen",
+      "pos": "verb",
+      "potentialOccurrences": 3,
+      "target": "𓋴𓅱𓊃𓐍𓎺𓏛"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-reviewed",
+      "lemma": "wretch",
+      "pos": "noun",
+      "potentialOccurrences": 4,
+      "target": "𓎛𓅨𓂋𓅱𓅪𓀀"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "scorer",
+      "lemma": "yoke",
+      "pos": "noun",
+      "potentialOccurrences": 5,
+      "target": "𓎛𓏏𓂋𓍕𓅱"
+    },
+    {
+      "confidence": 1.0,
+      "evidence": "llm-generated",
+      "lemma": "yonder",
+      "pos": "adv",
+      "potentialOccurrences": 5,
+      "target": "𓇋𓅓"
+    }
+  ],
+  "gate": "swap",
+  "inputs": [
+    {
+      "name": "runtime-expansion-egy-v1.json",
+      "role": "audit",
+      "sha256": "a0bd4887d3f40c60a0187438b7f7283bdcad260cd185c49112e62494595689f6"
+    },
+    {
+      "name": "word-dispositions-egy-v1.json",
+      "role": "dispositions",
+      "sha256": "46e2da0ab884a2012e6e64982431eb57178795916f0bc1db02c4b066b7858f05"
+    }
+  ],
+  "language": "egy",
+  "languageLabel": "Middle Egyptian",
+  "measuredImpact": {
+    "acceptedSiteDelta": 1483,
+    "books": 2,
+    "deepDensityDisplaced": 82,
+    "deepDensityNetDelta": 0,
+    "deepDensityNewlyReached": 82,
+    "tokens": 228079
+  },
+  "promotionFingerprint": "e8472f0d3188fa05e7e48ebc96effbe73da46b1c016a78b62a11b4f8be2b9d93",
+  "promotionVersion": "a5-v1",
+  "schemaVersion": 1,
+  "sourceAuditFingerprint": "0629a80c25be67c395d56714689e4201500245f97c0bd17732011aed2def12d0",
+  "sourceDispositionFingerprint": "7008e19d58fe602297665e477f87dc20df563ad65c354e3fcaddd2ab90ecbe00",
+  "totals": {
+    "entries": 245,
+    "potentialOccurrences": 1562
+  }
+}

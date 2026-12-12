@@ -1,0 +1,122 @@
+{
+  "built": "2026-12-12T02:02:57Z",
+  "core_criteria": {
+    "confidence_min": 1.0,
+    "en_zipf_min": 3.5,
+    "pos": [
+      "adj",
+      "adv",
+      "noun",
+      "verb"
+    ]
+  },
+  "format": 1,
+  "inputs": {
+    "files": {
+      "code/emit.py": "sha256:7d7084a2bb36ada96469a3f7ed439c9f7137bfb75bb58af664c85761a0369225",
+      "code/grow.py": "sha256:06ecbb09385b5450d2c5bcc465896edd00073ccd6d908d6378dd0a855439a533",
+      "code/hazards.py": "sha256:58c606a704ff4d01f6556e30e0e0d24de22a37bedfc38b6919fe2cbddf0b152a",
+      "code/langs.py": "sha256:38fc2993a9737aabebf4aea01cf5713368a5b74e3ad6b4211e1bd2627b5a5666",
+      "code/rechecklane.py": "sha256:6526569fb32d99c3519049e45a14ac6d9861b4b68b7498b36c5cdf02c5452906",
+      "code/registerlane.py": "sha256:d60049ec43a3c3372fb8a916fedfcd8c4760fb7a9687386c53036792528de178",
+      "code/review.py": "sha256:1229203c0a24ae3bf4ac73ca429141bc308cd8bfd15d73cc90d16460f1f3b393",
+      "code/safetylane.py": "sha256:30a99e8b25fe2e257599516ca8edbfbb3a46c1b4fd5c693a16d6d7a7ec6dee8b",
+      "code/textnorm.py": "sha256:b08b801d13390d26aa71fb5a0d6a2a38ebb102bd71d4f918a232741fce77bf0f",
+      "code/vote.py": "sha256:e236323ce0f02df21010b5f66791b407f3cdbdaa076d557904c55b0f8ac7904e",
+      "expansion/verb-guards-egy-v1.json": null,
+      "expansion/word-promotions-egy-v1.json": "sha256:0ebd84b4ff5b3e97b49c5166ce8b1c0a44c994dd7a1e69e734a95a499bb61615",
+      "interim/egy.egyptian.tsv": "sha256:e2217b55e99d137047d9ae4d378f99f9890a915e5f57c331f42203e6f72547c4",
+      "interim/egy.forms.tsv": "sha256:37828d29e5610ca8a8be99db5bc0589fd3753a01786932c3181b76bc2d525598",
+      "review/agents.egy.jsonl": "sha256:29d61d24670a58658e6b478111779f9fdfd954d6ae9c0f778b6639c49e10966a",
+      "review/decisions.egy.tsv": null,
+      "review/decisions.llm.egy.tsv": null,
+      "review/decisions.llmreview.egy.tsv": "sha256:41ade5f97623b62a231f69554c02f9e37fc43f03ae633ecdb1fe826faa583fbf",
+      "review/decisions.llmselected.egy.tsv": "sha256:7ef59351db1e1ff6ab484676b126f74a0ca45ea9e35809fc511bcdb03933e210",
+      "review/generated-agents-forms.egy.tsv": null,
+      "review/generated-agents.egy.tsv": "sha256:dc61f173a2636eabda98425b0d085e41f291602f9b0be351b16a33a296abd2a9",
+      "review/generated-forms.egy.tsv": null,
+      "review/generated.egy.tsv": null,
+      "review/grow.egy.jsonl": null,
+      "review/judge.egy.jsonl": null,
+      "review/phrases.egy.json": "sha256:754742b295991265f8c14da3a1c617def13537efc15961e352ebeeb239fee7a3",
+      "review/recheck.egy.tsv": "sha256:d0443344b81ff0e801fcfabc520160f5dbd9039c3e9f5024d0f59f22fd38b4a6",
+      "review/register.egy.tsv": null,
+      "review/safety.egy.tsv": "sha256:4a82b3ff08a8a40051c32e104246d0745ee8442147820cc09544498f60ba1ed5",
+      "review/tiebreak.egy.jsonl": null
+    },
+    "fingerprint": "sha256:0b4ded662ecb80b1299e56eb1abcd96ef2791a4fb25bc33125093ac1cac050ff",
+    "rubric": "sha256:ee7d99fc5980ebcd87912477160ed72e6f1d9895a256c1fa88e8d88093c508a4"
+  },
+  "language": "egy",
+  "licence": {
+    "commercial_use": true,
+    "key": "CC-BY-SA-4.0",
+    "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "share_alike": true,
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "max_candidates_per_entry": 4,
+  "phrases": {
+    "entries": 262,
+    "file": "phrases.json",
+    "format": 1
+  },
+  "promotions": {
+    "entries": 245,
+    "file": "word-promotions.json",
+    "fingerprint": "e8472f0d3188fa05e7e48ebc96effbe73da46b1c016a78b62a11b4f8be2b9d93",
+    "format": 1,
+    "sha256": "0ebd84b4ff5b3e97b49c5166ce8b1c0a44c994dd7a1e69e734a95a499bb61615",
+    "version": "a5-v1"
+  },
+  "sharding": {
+    "algorithm": "fnv1a-32",
+    "count": 64
+  },
+  "sources": [
+    {
+      "file": null,
+      "licence": "PD",
+      "name": "egyptian-core-lexicon",
+      "sha256": null
+    },
+    {
+      "file": "kaikki-egyptian.jsonl",
+      "licence": "CC-BY-SA-4.0",
+      "name": "kaikki-egy",
+      "sha256": "7aacdf289059631b4299150d043846e73b04aacf887615080349afa16ea36c08"
+    },
+    {
+      "file": null,
+      "licence": "PD",
+      "name": "llm-generated",
+      "sha256": null
+    },
+    {
+      "file": "tla-earlier-egyptian-v18.jsonl",
+      "licence": "CC-BY-SA-4.0",
+      "name": "tla",
+      "sha256": "13d4f6e17e5348c4a1dcf1c02795c8401367e187eaf903da325a1cf83a998f99"
+    },
+    {
+      "file": null,
+      "licence": "CC-BY-SA-4.0",
+      "name": "wiktionary-mdc",
+      "sha256": null
+    }
+  ],
+  "tiers": {
+    "core": {
+      "bytes_gzipped": 154819,
+      "lemmas": 2105,
+      "shards": 64
+    },
+    "extended": {
+      "bytes_gzipped": 104964,
+      "lemmas": 1679,
+      "shards": 64
+    }
+  },
+  "total_bytes_gzipped": 259783,
+  "version": "v1"
+}
