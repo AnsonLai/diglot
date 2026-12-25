@@ -1,0 +1,110 @@
+{
+  "built": "2026-12-25T00:34:29Z",
+  "core_criteria": {
+    "confidence_min": 1.0,
+    "en_zipf_min": 3.5,
+    "pos": [
+      "adj",
+      "adv",
+      "noun",
+      "verb"
+    ]
+  },
+  "format": 1,
+  "inputs": {
+    "files": {
+      "code/emit.py": "sha256:43076b519c7663d479e330c4c7e5247bb3dc7bcba56d838df21dabd19c1c2d42",
+      "code/grow.py": "sha256:8aca9fe9779dd173e8b0a19e0bb5e85cf5d5fa2e0aeb816759048eb8cdfb1417",
+      "code/hazards.py": "sha256:58c606a704ff4d01f6556e30e0e0d24de22a37bedfc38b6919fe2cbddf0b152a",
+      "code/langs.py": "sha256:70262c208c7f5d6d67b4b29b541cb7915de5e766940af33cf107e78ab5b81d1b",
+      "code/phraselane.py": "sha256:cebd600f0bc0c111c95fac631ef23a3b7db4ad3fa3d471bfa563f94369223799",
+      "code/rechecklane.py": "sha256:6526569fb32d99c3519049e45a14ac6d9861b4b68b7498b36c5cdf02c5452906",
+      "code/registerlane.py": "sha256:d60049ec43a3c3372fb8a916fedfcd8c4760fb7a9687386c53036792528de178",
+      "code/review.py": "sha256:1229203c0a24ae3bf4ac73ca429141bc308cd8bfd15d73cc90d16460f1f3b393",
+      "code/safetylane.py": "sha256:30a99e8b25fe2e257599516ca8edbfbb3a46c1b4fd5c693a16d6d7a7ec6dee8b",
+      "code/textnorm.py": "sha256:b08b801d13390d26aa71fb5a0d6a2a38ebb102bd71d4f918a232741fce77bf0f",
+      "code/vote.py": "sha256:44ad1a8cd90628ab4638b01f97da89a5958d0625188f9f06abbac7c1f1147527",
+      "expansion/verb-guards-jpn-v1.json": null,
+      "expansion/word-promotions-jpn-v1.json": null,
+      "interim/jpn.jmdict.tsv": "sha256:53910e4bcbb0e1c7f7d3817838b8f012065a5c456bab33d92ec36553e8820f62",
+      "interim/jpn.kaikki.tsv": "sha256:8ea4a0838177e51f393fa5df2e4b318982aff8e51f0fbdd13ff0406f0736498f",
+      "review/agents.jpn.jsonl": "sha256:6042c828be4f2d3adbfa792360b3ab47bdd9499b338fc2d7d90c1b1093ee595e",
+      "review/decisions.jpn.tsv": null,
+      "review/decisions.llm.jpn.tsv": null,
+      "review/decisions.llmreview.jpn.tsv": "sha256:d9533e921924181bdda6f4931538ac8619ca0e4219abdd2b1c38fd06fdc5c81d",
+      "review/decisions.llmselected.jpn.tsv": "sha256:847add1e0500b3ef61b38c04c2671e64731247aa8a52e7f5383a206cbb9c586b",
+      "review/generated-agents-forms.jpn.tsv": null,
+      "review/generated-agents.jpn.tsv": "sha256:57bc72c0b0aeec42a44dcbc3a437d39b11fdee3c7b17f4719e7476529bf4eb20",
+      "review/generated-forms.jpn.tsv": null,
+      "review/generated.jpn.tsv": null,
+      "review/grow.jpn.jsonl": null,
+      "review/judge.jpn.jsonl": null,
+      "review/phrase.jpn.tsv": "sha256:52064a47f1416eedaad88a2d8b2af12f7131258b26a4229406596d44f6993755",
+      "review/phrases.jpn.json": null,
+      "review/recheck.jpn.tsv": "sha256:c5fca6e6a936c9d5ea4986a73983de894e355eab458e72808af6e2598e0c817e",
+      "review/register.jpn.tsv": null,
+      "review/safety.jpn.tsv": "sha256:363d86b72d07377b7e075be383083e8d2352cca6b1cda3e90da53568a3a4c1a8",
+      "review/tiebreak.jpn.jsonl": null
+    },
+    "fingerprint": "sha256:f938d1b7e85fb9ebcc9f12b7f6be59e9d0c3acec1014be0224ccd8d9fd717259",
+    "rubric": "sha256:9ac493d7d5591cf4d93420cfe8a0700cca26304d8fe555e5bf333cf0610eb06c"
+  },
+  "language": "jpn",
+  "licence": {
+    "commercial_use": true,
+    "key": "CC-BY-SA-4.0",
+    "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "share_alike": true,
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "max_candidates_per_entry": 4,
+  "phrases": {
+    "entries": 636,
+    "file": "phrases.json",
+    "format": 1
+  },
+  "sharding": {
+    "algorithm": "fnv1a-32",
+    "count": 64
+  },
+  "sources": [
+    {
+      "file": "JMdict_e.gz",
+      "licence": "CC-BY-SA-4.0",
+      "name": "jmdict",
+      "sha256": "a3e5d25d16ee6b14e19858d3eadb9613e485f77dc38a65f643a568fee15391ce"
+    },
+    {
+      "file": "JmdictFurigana.json",
+      "licence": "CC-BY-SA-4.0",
+      "name": "jmdict-furigana",
+      "sha256": "5367799e77eb385f037d52d2c1778efc0fc0d350aefa7c7fad4ac01e37a59bd4"
+    },
+    {
+      "file": "kaikki-raw.jsonl.gz",
+      "licence": "CC-BY-SA-4.0",
+      "name": "kaikki",
+      "sha256": "0071ccc21e6b35bcb0d57a742eac5868e5b21b7bf7ec99b1755982ca28dbed94"
+    },
+    {
+      "file": null,
+      "licence": "PD",
+      "name": "llm-generated",
+      "sha256": null
+    }
+  ],
+  "tiers": {
+    "core": {
+      "bytes_gzipped": 1178098,
+      "lemmas": 7227,
+      "shards": 64
+    },
+    "extended": {
+      "bytes_gzipped": 3013820,
+      "lemmas": 33880,
+      "shards": 64
+    }
+  },
+  "total_bytes_gzipped": 4191918,
+  "version": "v1"
+}

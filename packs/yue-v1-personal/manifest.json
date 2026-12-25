@@ -1,0 +1,104 @@
+{
+  "built": "2026-12-25T00:02:40Z",
+  "core_criteria": {
+    "confidence_min": 1.0,
+    "en_zipf_min": 3.5,
+    "pos": [
+      "adj",
+      "adv",
+      "noun",
+      "verb"
+    ]
+  },
+  "format": 1,
+  "inputs": {
+    "files": {
+      "code/emit.py": "sha256:43076b519c7663d479e330c4c7e5247bb3dc7bcba56d838df21dabd19c1c2d42",
+      "code/grow.py": "sha256:8aca9fe9779dd173e8b0a19e0bb5e85cf5d5fa2e0aeb816759048eb8cdfb1417",
+      "code/hazards.py": "sha256:58c606a704ff4d01f6556e30e0e0d24de22a37bedfc38b6919fe2cbddf0b152a",
+      "code/langs.py": "sha256:70262c208c7f5d6d67b4b29b541cb7915de5e766940af33cf107e78ab5b81d1b",
+      "code/rechecklane.py": "sha256:6526569fb32d99c3519049e45a14ac6d9861b4b68b7498b36c5cdf02c5452906",
+      "code/registerlane.py": "sha256:d60049ec43a3c3372fb8a916fedfcd8c4760fb7a9687386c53036792528de178",
+      "code/review.py": "sha256:1229203c0a24ae3bf4ac73ca429141bc308cd8bfd15d73cc90d16460f1f3b393",
+      "code/safetylane.py": "sha256:30a99e8b25fe2e257599516ca8edbfbb3a46c1b4fd5c693a16d6d7a7ec6dee8b",
+      "code/textnorm.py": "sha256:b08b801d13390d26aa71fb5a0d6a2a38ebb102bd71d4f918a232741fce77bf0f",
+      "code/vote.py": "sha256:44ad1a8cd90628ab4638b01f97da89a5958d0625188f9f06abbac7c1f1147527",
+      "expansion/verb-guards-yue-v1.json": "sha256:6325b2e98e5c7ef783cd90089dcdc805055e9b4c10a4cbb2dd772fd200856f62",
+      "expansion/word-promotions-yue-v1.json": null,
+      "interim/yue.wordshk.tsv": "sha256:393c2f8c1ca21798b7a9c077fced19173310dbb721683496e45c148345fd7401",
+      "review/agents.yue.jsonl": "sha256:c86791d854452bab054148de1d99e44a680ac372861c4a1037e5bc4d0037221d",
+      "review/decisions.llm.yue.tsv": "sha256:622b305c12443715c9e94a3f8315270bb3ca4b3109c82a103189b464373fdb73",
+      "review/decisions.llmreview.yue.tsv": "sha256:1c9fb0c8380691533c9245a36d534f4cb9b6ce8a98c8457d9613a8a0f37db337",
+      "review/decisions.llmselected.yue.tsv": "sha256:73f8c395e0df64952530793e8a9568299e13c38f7e9b4fd3afaf304d19191644",
+      "review/decisions.yue.tsv": null,
+      "review/generated-agents-forms.yue.tsv": null,
+      "review/generated-agents.yue.tsv": "sha256:6f64121deaa544733374d81834d24009155b3f22ddc60c91da5061827b3bb6aa",
+      "review/generated-forms.yue.tsv": null,
+      "review/generated.yue.tsv": null,
+      "review/grow.yue.jsonl": null,
+      "review/judge.yue.jsonl": "sha256:dbcd72d0cd1de388c9b3084eadec4c971e0a0007e3d3f6ce489dbc73de4c1088",
+      "review/phrases.yue.json": "sha256:697d6cd563da2c8eb31f09a14c291f33d8e52221c6e982b3d85c03fa168b1b0a",
+      "review/recheck.yue.tsv": "sha256:86886f42f66ddab969f7d8e1b030539de2e041c17b93f85e28e983729be3907c",
+      "review/register.yue.tsv": "sha256:d441b97cd355179008a60bee8b21dfffe3a9361f42bce9aed30a9c36bb687e44",
+      "review/safety.yue.tsv": "sha256:3af8fa040ce83da7977871fbe956698819cbe2cd2061a51ec705447fa28677ec",
+      "review/tiebreak.yue.jsonl": null
+    },
+    "fingerprint": "sha256:4f314d0b1af1c41a81948ac4e78c5e195d38d1dbba60dff6f7a19f560ea4701f",
+    "rubric": "sha256:fcc9e0554efee9040e8ad6ca5e55eedb530a368246c6d3741ced6437d02d238a"
+  },
+  "language": "yue",
+  "licence": {
+    "commercial_use": false,
+    "key": "NC-ODL",
+    "name": "Non-Commercial Open Data License",
+    "share_alike": false,
+    "url": "https://words.hk/base/hoifong/"
+  },
+  "max_candidates_per_entry": 4,
+  "phrases": {
+    "entries": 702,
+    "file": "phrases.json",
+    "format": 1
+  },
+  "sharding": {
+    "algorithm": "fnv1a-32",
+    "count": 64
+  },
+  "sources": [
+    {
+      "file": null,
+      "licence": "PD",
+      "name": "llm-generated",
+      "sha256": null
+    },
+    {
+      "file": "all-1785960301.csv.gz",
+      "licence": "NC-ODL",
+      "name": "wordshk",
+      "sha256": "299ce903c954b38688855e82e55b8c8749b5c009fbd232c43ea77e16b0dc90a1"
+    }
+  ],
+  "tiers": {
+    "core": {
+      "bytes_gzipped": 360952,
+      "lemmas": 5141,
+      "shards": 64
+    },
+    "extended": {
+      "bytes_gzipped": 170228,
+      "lemmas": 3152,
+      "shards": 64
+    }
+  },
+  "total_bytes_gzipped": 531180,
+  "verb_guards": {
+    "entries": 92,
+    "file": "verb-guards.json",
+    "fingerprint": "3dee5b825f40565575502c2bc90753afcf12991c7df974ae695a1952f8f21852",
+    "format": 1,
+    "inputFingerprint": "8e904d9b42e993c0e29cb711b45aacd3d775be9749019f1aa630739fa26b54e0",
+    "sha256": "902c984d7afa0a5463c099d3048792ba275ecab0dba278580c56a528c57f184f",
+    "version": "a11-v1"
+  },
+  "version": "v1-personal"
+}

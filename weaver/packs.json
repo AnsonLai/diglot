@@ -1,0 +1,36 @@
+{
+  "packs": [
+    {
+      "id": "fra-v1",
+      "lang": "fra",
+      "label": "French",
+      "targetEpubLang": "fr",
+      "supportsRuby": false,
+      "supportsStyle": false
+    },
+    {
+      "id": "yue-v1-personal",
+      "lang": "yue",
+      "label": "Cantonese",
+      "targetEpubLang": "yue",
+      "supportsRuby": true,
+      "supportsStyle": true
+    },
+    {
+      "id": "egy-v1",
+      "lang": "egy",
+      "label": "Middle Egyptian",
+      "targetEpubLang": "egy",
+      "supportsRuby": true,
+      "supportsStyle": false
+    },
+    {
+      "id": "jpn-v1",
+      "lang": "jpn",
+      "label": "Japanese",
+      "targetEpubLang": "ja",
+      "supportsRuby": true,
+      "supportsStyle": false
+    }
+  ]
+}

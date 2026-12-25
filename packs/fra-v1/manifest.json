@@ -1,0 +1,124 @@
+{
+  "built": "2026-12-20T21:43:02Z",
+  "core_criteria": {
+    "confidence_min": 1.0,
+    "en_zipf_min": 3.5,
+    "pos": [
+      "adj",
+      "adv",
+      "noun"
+    ]
+  },
+  "format": 1,
+  "head_genders": {
+    "entries": 20217,
+    "file": "head-genders.json",
+    "format": 1,
+    "sha256": "75fd33afb38f8003285a0aafc247657c935cc81b98ae249476576f5eef2f9169"
+  },
+  "inputs": {
+    "files": {
+      "code/emit.py": "sha256:43076b519c7663d479e330c4c7e5247bb3dc7bcba56d838df21dabd19c1c2d42",
+      "code/grow.py": "sha256:8aca9fe9779dd173e8b0a19e0bb5e85cf5d5fa2e0aeb816759048eb8cdfb1417",
+      "code/hazards.py": "sha256:58c606a704ff4d01f6556e30e0e0d24de22a37bedfc38b6919fe2cbddf0b152a",
+      "code/langs.py": "sha256:4bd48004caecf403fc73476fb54fbe27b42f50d9f893a00c4e626c161877aee5",
+      "code/phraselane.py": "sha256:cebd600f0bc0c111c95fac631ef23a3b7db4ad3fa3d471bfa563f94369223799",
+      "code/rechecklane.py": "sha256:6526569fb32d99c3519049e45a14ac6d9861b4b68b7498b36c5cdf02c5452906",
+      "code/registerlane.py": "sha256:d60049ec43a3c3372fb8a916fedfcd8c4760fb7a9687386c53036792528de178",
+      "code/review.py": "sha256:1229203c0a24ae3bf4ac73ca429141bc308cd8bfd15d73cc90d16460f1f3b393",
+      "code/safetylane.py": "sha256:30a99e8b25fe2e257599516ca8edbfbb3a46c1b4fd5c693a16d6d7a7ec6dee8b",
+      "code/textnorm.py": "sha256:b08b801d13390d26aa71fb5a0d6a2a38ebb102bd71d4f918a232741fce77bf0f",
+      "code/vote.py": "sha256:44ad1a8cd90628ab4638b01f97da89a5958d0625188f9f06abbac7c1f1147527",
+      "expansion/verb-guards-fra-v1.json": null,
+      "expansion/word-promotions-fra-v1.json": "sha256:8e5e556e887d027767f7974ef878202dfa272fbe6fdda9a9813d0b8400d05124",
+      "interim/fra.dbnary.tsv": "sha256:f5b97adfcb95fe47b797d836a7299afa2b7ac72a4be85b07b6ac3b859d5e881b",
+      "interim/fra.forms.tsv": "sha256:1eac1ec68d13e35f209ec4044374fdc2d14c0ec62a07676d460c72b1441630f7",
+      "interim/fra.kaikki.tsv": "sha256:e6bb553050edf9416c1f342e1d7e96d028212e515dc516983863440255aa9bc3",
+      "review/agents.fra.jsonl": "sha256:fff3a5d44b2b00cf36c5bd7ae1b0ace771954de1cd808047b78bd9b782733c63",
+      "review/decisions.fra.tsv": null,
+      "review/decisions.llm.fra.tsv": "sha256:7433de85992bd0b6dfb72475217b1950f35ddd042cd68c821d6c686f016eb4f1",
+      "review/decisions.llmreview.fra.tsv": "sha256:81689300be88a190519d834dc9d2b537c83d7c35fdb3efbbc903f6c0e2406178",
+      "review/decisions.llmselected.fra.tsv": "sha256:1653ca9c8ac07dcf7111169eeb5a7fdac35f93f320d00aeff975df8a63bcb5b3",
+      "review/generated-agents-forms.fra.tsv": "sha256:0c23f2cecb64958d70cdb67f8fc9ddbfa8b7c711dab06da50279dfde7b9b25e1",
+      "review/generated-agents.fra.tsv": "sha256:d50c15ba0074f85bd9eda40286e419986963dd40d5681ad32a67edc48f5c67af",
+      "review/generated-forms.fra.tsv": null,
+      "review/generated.fra.tsv": null,
+      "review/grow.fra.jsonl": null,
+      "review/judge.fra.jsonl": "sha256:366767bf908d684fca6622053eb6ac7a44f392dc284bab2a42fc59605c4a052c",
+      "review/phrase.fra.tsv": "sha256:980f61478ad89c50183629f1b6b082b7d85793e1eb46c32936c3186e0d198135",
+      "review/phrases.fra.json": null,
+      "review/recheck.fra.tsv": "sha256:871d8bcfdbd5919d26d4b3a2a1c8eb20a7a91b23087a101ff237a2d9c54f16e6",
+      "review/register.fra.tsv": null,
+      "review/safety.fra.tsv": "sha256:1a9622c88f18436ecba3a840ec3610a2be8ef1c32fc8601f879239790fc5e73d",
+      "review/tiebreak.fra.jsonl": null
+    },
+    "fingerprint": "sha256:6850f91fa967ffbeb46a60c341c170364ea6204d302b0bf04491c91831e7e493",
+    "rubric": "sha256:3a08167fe5bb656e7e9c27360baf7ab0237ce4a967a7f823b0f110adae08c88b"
+  },
+  "language": "fra",
+  "licence": {
+    "commercial_use": true,
+    "key": "CC-BY-SA-4.0",
+    "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "share_alike": true,
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "max_candidates_per_entry": 4,
+  "phrases": {
+    "entries": 74,
+    "file": "phrases.json",
+    "format": 1
+  },
+  "promotions": {
+    "entries": 202,
+    "file": "word-promotions.json",
+    "fingerprint": "7fbaa328b128e505d2f987b336f920497171bd540f5cd0e944c269eb17b8f37b",
+    "format": 1,
+    "sha256": "8e5e556e887d027767f7974ef878202dfa272fbe6fdda9a9813d0b8400d05124",
+    "version": "a5-v1"
+  },
+  "sharding": {
+    "algorithm": "fnv1a-32",
+    "count": 64
+  },
+  "sources": [
+    {
+      "file": "en_dbnary_ontolex.ttl.bz2",
+      "licence": "CC-BY-SA-4.0",
+      "name": "dbnary",
+      "sha256": "eec2a5c162ddf4cc0a410e0ec24f5417cc31c387de8b22a93bfa45afdb94e3b3"
+    },
+    {
+      "file": "kaikki-raw.jsonl.gz",
+      "licence": "CC-BY-SA-4.0",
+      "name": "kaikki",
+      "sha256": "0071ccc21e6b35bcb0d57a742eac5868e5b21b7bf7ec99b1755982ca28dbed94"
+    },
+    {
+      "file": "kaikki-raw.jsonl.gz",
+      "licence": "CC-BY-SA-4.0",
+      "name": "kaikki-fr",
+      "sha256": "0071ccc21e6b35bcb0d57a742eac5868e5b21b7bf7ec99b1755982ca28dbed94"
+    },
+    {
+      "file": null,
+      "licence": "PD",
+      "name": "llm-generated",
+      "sha256": null
+    }
+  ],
+  "tiers": {
+    "core": {
+      "bytes_gzipped": 446245,
+      "lemmas": 7270,
+      "shards": 64
+    },
+    "extended": {
+      "bytes_gzipped": 1500245,
+      "lemmas": 36442,
+      "shards": 64
+    }
+  },
+  "total_bytes_gzipped": 1946490,
+  "version": "v1"
+}

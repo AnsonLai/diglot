@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EPUB Weaver — Diglot Weave</title>
+  <script type="module" crossorigin src="./assets/index-DIfa-rRo.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BTfpXvIU.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">Diglot Weave Reader</p>
+      <h1>EPUB Weaver</h1>
+      <p class="subtitle">
+        Weave target-language vocabulary into any English <code>.epub</code> and rewrite its
+        language metadata so classic e-readers open the target dictionary on tap.
+      </p>
+    </header>
+
+    <section class="card" aria-label="Weave configuration">
+      <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Drop an EPUB file here or click to browse">
+        <input id="file-input" class="sr-only" type="file" accept=".epub,application/epub+zip">
+        <div class="dropzone-empty" id="dropzone-empty">
+          <div class="drop-icon" aria-hidden="true">&#128214;</div>
+          <p class="drop-title">Drop an <code>.epub</code> file here</p>
+          <p class="drop-hint">or <span class="browse-link">click to browse</span></p>
+        </div>
+        <div class="dropzone-selected hidden" id="dropzone-selected">
+          <p class="file-name" id="file-name"></p>
+          <p class="file-meta" id="file-meta"></p>
+          <button type="button" class="btn-link" id="clear-file">Choose a different file</button>
+        </div>
+      </div>
+
+      <form id="weave-form" class="controls">
+        <div class="field">
+          <label for="lang-select">Target language</label>
+          <select id="lang-select" name="lang" required>
+            <option value="" disabled selected>Loading packs…</option>
+          </select>
+          <p class="field-note" id="lang-note"></p>
+        </div>
+
+        <details class="settings-details">
+          <summary class="settings-summary">Settings</summary>
+          <div class="settings-body">
+            <div class="field">
+              <div class="field-row">
+                <label for="density-range">Weave density</label>
+                <span class="density-badge" id="density-label">3 — Rich</span>
+              </div>
+              <input id="density-range" name="density" type="range" min="1" max="4" step="1" value="3">
+              <div class="range-ticks" aria-hidden="true">
+                <span>1 Light</span>
+                <span>2 Steady</span>
+                <span>3 Rich</span>
+                <span>4 Deep</span>
+              </div>
+            </div>
+
+            <div class="field hidden" id="cantonese-style-field">
+              <label for="style-select">Cantonese register</label>
+              <select id="style-select" name="style">
+                <option value="balanced" selected>Balanced (everyday in dialogue, neutral in narration)</option>
+                <option value="everyday">Everyday (colloquial everywhere)</option>
+                <option value="neutral">Neutral (written/literary)</option>
+              </select>
+            </div>
+
+            <div class="field checkbox-field hidden" id="ruby-field">
+              <label class="checkbox-label" for="ruby-toggle">
+                <input id="ruby-toggle" name="ruby" type="checkbox" checked>
+                <span>Include <code>&lt;ruby&gt;</code> pronunciation annotations</span>
+              </label>
+              <p class="field-note">Adds jyutping (Cantonese) or transliteration (Egyptian) above woven words.</p>
+            </div>
+
+            <div class="field checkbox-field" id="ruby-gloss-field">
+              <label class="checkbox-label" for="ruby-gloss-toggle">
+                <input id="ruby-gloss-toggle" name="rubyGloss" type="checkbox">
+                <span>Include English translation in <code>&lt;ruby&gt;</code></span>
+              </label>
+              <p class="field-note">Shows both reading and English word above woven text (recommended for Middle Egyptian).</p>
+            </div>
+
+            <div class="field" id="ruby-style-field">
+              <label for="ruby-style-select">Annotation style</label>
+              <select id="ruby-style-select" name="rubyStyle">
+                <option value="ruby" selected>Ruby above text (&lt;ruby&gt; with &lt;rp&gt; fallback)</option>
+                <option value="inline">Inline parentheses — word (reading) for legacy e-readers</option>
+              </select>
+            </div>
+
+            <div class="field checkbox-field" id="context-field">
+              <label class="checkbox-label" for="context-toggle">
+                <input id="context-toggle" name="contextCheck" type="checkbox">
+                <span>Check each word in context with Gemini Decision</span>
+              </label>
+              <p class="field-note">
+                Asks Google's Gemini Decision model whether each woven word fits its sentence, and leaves the
+                ones it doubts in English. Uses your own Gemini API key, and sends every woven sentence to Google.
+              </p>
+            </div>
+
+            <div class="context-options hidden" id="context-options">
+              <div class="field">
+                <label for="context-key">Gemini API key</label>
+                <input id="context-key" name="geminiKey" type="password" autocomplete="off" spellcheck="false"
+                       placeholder="Gemini API key">
+                <p class="field-note">Kept only in this browser.</p>
+              </div>
+              <div class="field">
+                <label for="context-plan">Gemini plan</label>
+                <select id="context-plan" name="geminiPlan">
+                  <option value="free">Free: about 20 minutes for a typical novel</option>
+                  <option value="paid">Paid: about a minute</option>
+                </select>
+                <p class="field-note">
+                  Paid is for a key with billing on, and costs about 25 cents for 15,000 words checked.
+                  A long book at a high density can take most of an hour on Free.
+                </p>
+              </div>
+              <div class="field">
+                <label for="context-model">Model</label>
+                <input id="context-model" name="contextModel" type="text" spellcheck="false">
+              </div>
+              <div class="field">
+                <div class="field-row">
+                  <label for="context-threshold">Keep a word when it fits with at least</label>
+                  <span class="density-badge" id="context-threshold-label">65%</span>
+                </div>
+                <input id="context-threshold" name="contextThreshold" type="range" min="0.05" max="0.95" step="0.05" value="0.65">
+                <p class="field-note" id="context-threshold-note"></p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <button type="submit" id="weave-btn" class="btn-primary" disabled>
+          Weave EPUB
+        </button>
+      </form>
+
+      <div id="progress-wrap" class="progress-wrap hidden" aria-live="polite">
+        <div class="progress-track">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <p id="progress-text" class="progress-text"></p>
+      </div>
+
+      <div id="status-box" class="status hidden" role="status" aria-live="polite"></div>
+
+      <div id="result-box" class="result hidden" aria-live="polite">
+        <h2 class="result-title">Woven EPUB ready</h2>
+        <dl class="stats-grid">
+          <div class="stat">
+            <dt>Woven words</dt>
+            <dd id="stat-woven">—</dd>
+          </div>
+          <div class="stat">
+            <dt>Chapters</dt>
+            <dd id="stat-chapters">—</dd>
+          </div>
+          <div class="stat">
+            <dt>Target EPUB lang</dt>
+            <dd id="stat-lang" class="mono">—</dd>
+          </div>
+        </dl>
+        <p class="field-note hidden" id="stat-context"></p>
+      </div>
+    </section>
+
+    <details class="card tips-card">
+      <summary class="tips-summary">E-Reader Setup &amp; Tips</summary>
+      <div class="tips-body">
+        <div class="tips-warning" role="note">
+          <strong>Avoid Send to Kindle for Middle Egyptian:</strong> Send to Kindle converts EPUBs on Amazon's servers and often strips embedded fonts, turning hieroglyphs into boxes. Convert to <strong>AZW3</strong> in Calibre and transfer via <strong>USB</strong> instead.
+        </div>
+
+        <div class="tips-group">
+          <h3>Kindle (Voyage &amp; older Kindles)</h3>
+          <ul>
+            <li>In Calibre: <strong>Convert books &rarr; Output: AZW3</strong>.</li>
+            <li><strong>Look &amp; feel &rarr; Fonts:</strong> check <em>Embed all fonts in document</em>, uncheck <em>Subset all embedded fonts</em>.</li>
+            <li><strong>Look &amp; feel &rarr; Styling:</strong> leave <em>Fonts</em> unchecked under <em>Filter style information</em>.</li>
+            <li>Transfer the <code>.azw3</code> over USB, then choose <strong>Aa &rarr; Font &rarr; Publisher Font</strong> on the Kindle.</li>
+            <li>For Middle Egyptian on older Kindles, use <strong>Inline</strong> annotation style with <strong>Include English translation in &lt;ruby&gt;</strong> checked.</li>
+          </ul>
+        </div>
+
+        <div class="tips-group">
+          <h3>Kobo</h3>
+          <ul>
+            <li>Sideload the <code>.epub</code> directly over USB.</li>
+            <li>If embedded hieroglyphs do not appear, switch the book's font setting to <strong>Publisher Default</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="tips-group">
+          <h3>Modern EPUB Readers (Apple Books, KOReader, PocketBook)</h3>
+          <ul>
+            <li>Open the <code>.epub</code> directly. Standard <code>&lt;ruby&gt;</code> works on most readers, or switch to <strong>Inline</strong> if <code>&lt;ruby&gt;</code> renders inline.</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+
+    <footer class="foot">
+      <p id="foot-local">Runs 100% locally in your browser — your books never leave this device.</p>
+      <p id="foot-context" class="hidden">Weaving runs in your browser. With the context check on, the sentences around
+        each woven word are sent to Google's Gemini API with your key.</p>
+      <p id="foot-credit" class="hidden">Dictionary data: <a id="credit-link" target="_blank" rel="noopener"></a></p>
+    </footer>
+  </main>
+
+</body>
+</html>

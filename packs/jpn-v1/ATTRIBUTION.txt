@@ -1,0 +1,22 @@
+ATTRIBUTION
+===========
+
+This dictionary pack is a derived work built from the sources below.
+Effective licence: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+This pack must be redistributed under the same licence, with this
+attribution file intact.
+
+Sources
+-------
+* jmdict [CC-BY-SA-4.0]
+  Japanese-English dictionary entries from JMdict / EDICT <https://www.edrdg.org/jmdict/j_jmdict.html>, CC BY-SA 4.0, Electronic Dictionary Research and Development Group (EDRDG).
+  Note: EDRDG asks for acknowledgement on each screen showing dictionary content, so the reader's gloss sheet must surface this credit in addition to Credits.
+* jmdict-furigana [CC-BY-SA-4.0]
+  Per-segment Japanese furigana alignments from JmdictFurigana <https://github.com/Doublevil/JmdictFurigana>, CC BY-SA 4.0, by Doublevil.
+* kaikki [CC-BY-SA-4.0]
+  Translations of English words extracted from Wiktionary via Wiktextract / kaikki.org. Wiktionary content is CC BY-SA. Cite: Tatu Ylonen, "Wiktextract: Wiktionary as Machine-Readable Structured Data", LREC 2022, pp. 1317-1325.
+* llm-generated [PD]
+  Model-generated entries for words no licensed dictionary covers, each verified by two model judges (dictpipe grow). No dictionary source; labelled 'model-generated' in the reader.
+  Note: Model output carries no upstream licence. Never shown words.hk text.
